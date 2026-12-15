@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:2563EB&height=150&section=header&text=JeongSeop%20Kim&fontSize=44&fontColor=ffffff&desc=Data%20Analyst&descAlignY=76&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,100:2563EB&height=110&section=header&text=JeongSeop%20Kim%20%C2%B7%20Data%20Analyst&fontSize=32&fontColor=ffffff&fontAlignY=40" width="100%" />
 
-### 데이터 전처리 · 지표 설계 · 예측 모델링으로 비즈니스 문제를 푸는 데이터 분석가
+**데이터 전처리 · 지표 설계 · 예측 모델링으로 비즈니스 문제를 푸는 데이터 분석가**
 
 Anyang, Korea · [tapdance0719@gmail.com](mailto:tapdance0719@gmail.com)
 
