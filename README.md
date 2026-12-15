@@ -31,7 +31,7 @@ Anyang, Korea · [tapdance0719@gmail.com](mailto:tapdance0719@gmail.com)
 | Project | Summary | Stack |
 | :--- | :--- | :--- |
 | **[sharedoffice_project](https://github.com/Tapdance07/sharedoffice_project)** | 공유 오피스 무료 체험 → 유료 전환 전략. 출입·결제 로그 9개 테이블을 세션 단위 통합 테이블로 재구성하고, 이탈·전환의 핵심 임계점(Day 2 재방문, 4시간 내 몰입)을 도출해 전환 KPI까지 제안 | Python, XGBoost, LightGBM, Optuna |
-| **[HRproject](https://github.com/Tapdance07/HRproject)** | 채용 플랫폼 '탐색형 유저' 전환 전략. 로그 파싱으로 유저 세그먼트를 분리하고 지원 퍼널 병목 구간을 분석해 전환 타깃과 개선안 도출 | Python, Pandas, Segmentation |
+| **[HRproject](https://github.com/Tapdance07/HRproject)** | 채용 플랫폼 '탐색형 유저' 전환 전략. 로그 파싱으로 유저 세그먼트를 분리하고 지원 퍼널 병목 구간을 분석해 전환 타깃과 개선안 도출 | Python, Pandas, Matplotlib |
 | **[CODINGTEST](https://github.com/Tapdance07/CODINGTEST)** · **[PythonAlgorithm](https://github.com/Tapdance07/PythonAlgorithm)** | 백준·프로그래머스 알고리즘 풀이 아카이브 (자동 푸시 + 직접 풀이 누적) | Python |
 | **Daily Practice** | 매일 아침 SQL · Pandas · ML 실전 문제 3문항과 해설을 날짜별 회차로 누적 (`daily_data`, 비공개 저장소 운영) | SQL, Pandas, scikit-learn |
 
